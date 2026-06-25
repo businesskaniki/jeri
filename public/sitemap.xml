@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+>
+
+  <url>
+    <loc>https://jericreative.com/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://jericreative.com/about</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://jericreative.com/services</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://jericreative.com/photography</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://jericreative.com/videography</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://jericreative.com/content-management</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://jericreative.com/portfolio</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://jericreative.com/contact</loc>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
